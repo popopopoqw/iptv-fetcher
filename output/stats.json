@@ -1,14 +1,14 @@
 {
-  "elapsed_seconds": 571.0,
-  "channels_final": 1982,
-  "entries_final": 2101,
-  "candidates_probed": 34227,
-  "candidates_playable": 5454,
+  "elapsed_seconds": 616.7,
+  "channels_final": 1977,
+  "entries_final": 2103,
+  "candidates_probed": 34617,
+  "candidates_playable": 5351,
   "regions": {
-    "cn-cctv": 19,
-    "cn-local": 210,
-    "cn-satellite": 23,
+    "cn-cctv": 21,
+    "cn-local": 212,
+    "cn-satellite": 24,
     "cn-hmt": 23,
-    "foreign": 1707
+    "foreign": 1697
   }
 }
